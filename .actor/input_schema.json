@@ -1,0 +1,15 @@
+{
+  "title": "SEO & Link Audit Input",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "urls": {
+      "title": "Page URLs",
+      "type": "array",
+      "description": "List of public webpage URLs to audit.",
+      "editor": "stringList",
+      "prefill": ["https://example.com"]
+    }
+  },
+  "required": ["urls"]
+}

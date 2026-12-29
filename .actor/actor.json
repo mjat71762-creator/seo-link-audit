@@ -1,0 +1,9 @@
+{
+  "actorSpecification": 1,
+  "name": "seo-link-audit",
+  "title": "SEO & Link Audit",
+  "description": "Extracts page title, meta description, H1 headings, and internal/external links from public URLs.",
+  "version": "1.0",
+  "input": "./input_schema.json",
+  "dockerfile": "../Dockerfile"
+}
